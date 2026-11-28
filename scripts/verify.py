@@ -31,6 +31,7 @@ for kind in ['pages','posts']:
   checked+=1
 missing=[];dependencies=[]
 for f in ROOT.rglob('*.html'):
+ if 'templates' in f.relative_to(ROOT).parts:continue
  if 'archive' in f.relative_to(ROOT).parts and f.name!='index.html':continue
  p=Inspect();p.feed(f.read_text())
  for ref in p.refs:

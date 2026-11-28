@@ -1,6 +1,8 @@
 from pathlib import Path
 from html.parser import HTMLParser
-import json,html,re,posixpath,hashlib
+import json,html,re
+from string import Template
+from format_html import format_html
 ROOT=Path(__file__).resolve().parents[1]
 pages=json.loads((ROOT/'archive/pages.json').read_text());posts=json.loads((ROOT/'archive/posts.json').read_text());media=json.loads((ROOT/'archive/media.json').read_text());urlmap=json.loads((ROOT/'archive/url-map.json').read_text())
 byid={x['id']:x for x in media}
@@ -28,18 +30,77 @@ class Rewrite(HTMLParser):
 def rewrite(s,prefix):p=Rewrite(prefix);p.feed(s);return ''.join(p.out)
 def image(mid,prefix='',caption=''):
  m=byid[mid];return '<figure><a href="'+prefix+urlmap[m['source_url']]+'"><img src="'+prefix+urlmap[m['source_url']]+'" alt="'+html.escape(m.get('alt_text') or html.unescape(m['title']['rendered']),quote=True)+'" loading="lazy"></a>'+('<figcaption>'+caption+'</figcaption>' if caption else '')+'</figure>'
+def read_introduction(filename, language, direction):
+    # README introductions are the source of truth for the homepage stories.
+    source = (ROOT / filename).read_text()
+    heading = source.splitlines()[0].lstrip('# ').strip()
+    marker = 'English |' if language == 'en' else '[English]('
+    position = source.index(marker)
+    body = source[position:].split('\n', 1)[1].strip()
+    paragraphs = []
+    for paragraph in re.split(r'\n\s*\n', body):
+        if paragraph.startswith(('---', '#', '- ')):
+            break
+        paragraphs.append(paragraph.strip())
+    if not paragraphs:
+        raise ValueError('No introduction found in ' + filename)
+    return {
+        'language': language,
+        'direction': direction,
+        'heading': heading,
+        'paragraphs': paragraphs,
+    }
+
+
 def introduction():
- sections=json.loads((ROOT/'content/introduction.json').read_text())
- def paragraph(s):
-  escaped=html.escape(s)
-  return '<p>'+re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',escaped)+'</p>'
- return ''.join('<section class="story" lang="'+s['language']+'" dir="'+s['direction']+'" aria-labelledby="story-'+s['language']+'"><h2 id="story-'+s['language']+'">'+html.escape(s['heading'])+'</h2>'+''.join(paragraph(p) for p in s['paragraphs'])+'</section>' for s in sections)
-def shell(path,title,content,extra=''):
- depth=len(Path(path).parts)-1;prefix='../'*depth
- nav=[('index.html','Home'),('about-me/index.html','About us'),('gallery/index.html','Photo archive'),('call-me/index.html','Call us')]
- navhtml=''.join('<a '+('aria-current="page" ' if x==path else '')+'href="'+prefix+x+'">'+label+'</a>' for x,label in nav)
- s='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'''+html.escape(title)+''' | Golden Eagle 4×4</title><meta name="description" content="Golden Eagle 4×4 Center — AmirAbbas Yahyaeian's classic four-wheel-drive restoration and engineering archive, since 2016."><link rel="stylesheet" href="'''+prefix+'''assets/site.css"></head><body><header><a class="brand" href="'''+prefix+'''index.html">GOLDEN EAGLE <span>4×4 CENTER · SINCE 2016</span></a><nav aria-label="Main navigation">'''+navhtml+'''</nav></header><main><div class="eyebrow">AMIRABBAS YAHYAEIAN · GOLDEN EAGLE</div><h1>'''+html.escape(title)+'''</h1>'''+extra+'''<article class="content">'''+content+'''</article></main><footer><strong>Golden Eagle — Since 2016</strong><p>Digital archive of the original goldeneagle.ir website. Original text, photographs and captions preserved.</p><p>Historical contact details and service descriptions are retained as part of the archive. The original site reports temporary closure from May 2022.</p><div><a href="'''+prefix+'''archive/index.html">Archive records</a> · <a href="https://github.com/amiryah1124/goldeneagle.ir">GitHub</a></div></footer></body></html>'''
- dest=ROOT/path;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(s)
+    sections = [
+        read_introduction('README.md', 'en', 'ltr'),
+        read_introduction('README.fa.md', 'fa', 'rtl'),
+    ]
+    # Retain the JSON as a generated copy, not a second editing location.
+    (ROOT / 'content/introduction.json').write_text(
+        json.dumps(sections, ensure_ascii=False, indent=2) + '\n'
+    )
+    rendered = []
+    for section in sections:
+        language = section['language']
+        rendered.append(
+            '<section class="story" lang="' + language + '" dir="' +
+            section['direction'] + '" aria-labelledby="story-' + language + '">'
+        )
+        rendered.append('<h2 id="story-' + language + '">' + html.escape(section['heading']) + '</h2>')
+        for paragraph in section['paragraphs']:
+            escaped = html.escape(paragraph)
+            escaped = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', escaped)
+            rendered.append('<p>' + escaped + '</p>')
+        rendered.append('</section>')
+    return '\n'.join(rendered)
+
+
+def shell(path, title, content, extra=''):
+    prefix = '../' * (len(Path(path).parts) - 1)
+    navigation = [
+        ('index.html', 'Home'),
+        ('about-me/index.html', 'About us'),
+        ('call-me/index.html', 'Call us'),
+    ]
+    links = []
+    for destination, label in navigation:
+        current = ' aria-current="page"' if destination == path else ''
+        links.append('<a' + current + ' href="' + prefix + destination + '">' + label + '</a>')
+    template = Template((ROOT / 'templates/page.html').read_text())
+    document = template.substitute(
+        title=html.escape(title),
+        prefix=prefix,
+        navigation='\n'.join(links),
+        extra=extra,
+        content=content,
+    )
+    destination = ROOT / path
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text(format_html(document))
+
+
 for p in pages+posts:
  path=routes[p['link']];prefix='../'*(len(Path(path).parts)-1);extra='';content=rewrite(p['content']['rendered'],prefix)
  if p['featured_media']:extra=image(p['featured_media'],prefix)
