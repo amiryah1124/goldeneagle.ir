@@ -28,6 +28,12 @@ class Rewrite(HTMLParser):
 def rewrite(s,prefix):p=Rewrite(prefix);p.feed(s);return ''.join(p.out)
 def image(mid,prefix='',caption=''):
  m=byid[mid];return '<figure><a href="'+prefix+urlmap[m['source_url']]+'"><img src="'+prefix+urlmap[m['source_url']]+'" alt="'+html.escape(m.get('alt_text') or html.unescape(m['title']['rendered']),quote=True)+'" loading="lazy"></a>'+('<figcaption>'+caption+'</figcaption>' if caption else '')+'</figure>'
+def introduction():
+ sections=json.loads((ROOT/'content/introduction.json').read_text())
+ def paragraph(s):
+  escaped=html.escape(s)
+  return '<p>'+re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',escaped)+'</p>'
+ return ''.join('<section class="story" lang="'+s['language']+'" dir="'+s['direction']+'" aria-labelledby="story-'+s['language']+'"><h2 id="story-'+s['language']+'">'+html.escape(s['heading'])+'</h2>'+''.join(paragraph(p) for p in s['paragraphs'])+'</section>' for s in sections)
 def shell(path,title,content,extra=''):
  depth=len(Path(path).parts)-1;prefix='../'*depth
  nav=[('index.html','Home'),('about-me/index.html','About us'),('gallery/index.html','Photo archive'),('call-me/index.html','Call us')]
@@ -37,7 +43,7 @@ def shell(path,title,content,extra=''):
 for p in pages+posts:
  path=routes[p['link']];prefix='../'*(len(Path(path).parts)-1);extra='';content=rewrite(p['content']['rendered'],prefix)
  if p['featured_media']:extra=image(p['featured_media'],prefix)
- if p['slug']=='home':extra='<p class="subtitle">Classic 4×4 restoration, engineering, and a family story.</p>'+extra
+ if p['slug']=='home':extra='<p class="subtitle">Classic 4×4 restoration, engineering, and a family story.</p>'+introduction()+'<h2>From the original website</h2>'+extra
  if p['slug']=='do-hv-laboratory':extra='<p class="archive-note">The panoramas below are embedded from TeliportMe and require that external service to remain available.</p>'
  shell(path,html.unescape(p['title']['rendered']),content,extra)
 gallery='<div class="gallery">'
