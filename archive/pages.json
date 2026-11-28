@@ -1,0 +1,503 @@
+[
+  {
+    "id": 162,
+    "date": "2024-03-29T23:39:47",
+    "date_gmt": "2024-03-29T23:39:47",
+    "guid": {
+      "rendered": "https://goldeneagle.ir/?page_id=162"
+    },
+    "modified": "2024-03-29T23:44:39",
+    "modified_gmt": "2024-03-29T23:44:39",
+    "slug": "do-hv-laboratory",
+    "status": "publish",
+    "type": "page",
+    "link": "https://goldeneagle.ir/do-hv-laboratory/",
+    "title": {
+      "rendered": "DO HV Laboratory"
+    },
+    "content": {
+      "rendered": "<div class=\"ose-wrapper ose-uid-d11147b907d2b7cae8c5893753e54bca ose-embedpress-responsive\" style=\"width:600px; height:550px; max-height:550px; max-width:100%; display:inline-block;\"><iframe loading=\"lazy\" allowFullScreen=\"true\" width=\"600\" height=\"550\" src=\"https://teliportme.com/view/2234153?utm_medium=android&#038;utm_source=share-panorama\" > </iframe></div>\n\n\n\n<iframe loading=\"lazy\" src=\"https://teliportme.com/embed/2234153?ar=-3&#038;sfc=t&#038;lp=lt&#038;ls=d&#038;lz=50&#038;lo=1\" frameBorder=\"0\" scrolling=\"no\" height=\"500\" width=\"100%\" allowFullScreen allow=\"vr,gyroscope,accelerometer,fullscreen\"></iframe>\n\n\n\n<p></p>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-162",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/162",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/comments?post=162"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 5,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/162/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 167,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/162/revisions/167"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/media?parent=162"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "date": "2021-05-11T04:48:39",
+    "date_gmt": "2021-05-11T04:48:39",
+    "guid": {
+      "rendered": "http://goldeneagle.ir/?page_id=85"
+    },
+    "modified": "2022-06-28T22:25:54",
+    "modified_gmt": "2022-06-28T22:25:54",
+    "slug": "home",
+    "status": "publish",
+    "type": "page",
+    "link": "https://goldeneagle.ir/",
+    "title": {
+      "rendered": "عقاب طلایی"
+    },
+    "content": {
+      "rendered": "\n<p>.</p>\n\n\n\n<p>Exceptional and exclusive restoration and upgrade services for classic 4wd vehicles.</p>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>. Exceptional and exclusive restoration and upgrade services for classic 4wd vehicles.</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 146,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-85",
+      "page",
+      "type-page",
+      "status-publish",
+      "has-post-thumbnail",
+      "hentry"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/85",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/comments?post=85"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 6,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/85/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 124,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/85/revisions/124"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/media/146"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/media?parent=85"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "date": "2021-03-21T15:17:58",
+    "date_gmt": "2021-03-21T15:17:58",
+    "guid": {
+      "rendered": "http://goldeneagle.ir/?page_id=8"
+    },
+    "modified": "2023-11-07T21:00:15",
+    "modified_gmt": "2023-11-07T21:00:15",
+    "slug": "about-me",
+    "status": "publish",
+    "type": "page",
+    "link": "https://goldeneagle.ir/about-me/",
+    "title": {
+      "rendered": "About us"
+    },
+    "content": {
+      "rendered": "\n<p>** Important note: From May 2022, Golden Eagle 4×4 Center is temporarily closed.</p>\n\n\n\n<p>My research interests centered around Internal Combustion (IC) engines and Automobile Suspension during my undergrad at the IAU. I attended different courses and internships to enhance my knowledge in those areas. My Bachelor’s degree dissertation was titled: &#8220;Analysis of the Performance and Effect of the Camshaft on the Output Power and Torque of the Internal Combustion Engine.” Then I started working in the Automotive industry and considering the intuitions I had gotten from my father&#8217;s activities &#8211; both as a race driver and professional auto-mechanic &#8211; I established Golden Eagle 4&#215;4 Center to keep up with my projects and provide special public services: classic car restoration, including engine, power-train, suspension, and wiring, and high-level modifications for 4&#215;4 vehicles; engine swap, suspension upgrade, etc. </p>\n\n\n\n<p> </p>\n\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"979\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-125617_PicsArt1-1024x979.jpg\" alt=\"\" class=\"wp-image-46\" style=\"width:637px;height:608px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-125617_PicsArt1-1024x979.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-125617_PicsArt1-300x287.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-125617_PicsArt1-768x734.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-125617_PicsArt1.jpg 1077w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">My father next to the driver-side door of an L6 1978 Golden eagle </figcaption></figure>\n</div>\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"768\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-104441_PicsArt1-1024x768.jpg\" alt=\"\" class=\"wp-image-23\" style=\"width:638px;height:478px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-104441_PicsArt1-1024x768.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-104441_PicsArt1-300x225.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-104441_PicsArt1-768x576.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-104441_PicsArt1.jpg 1080w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Me! When I was 16 next to a 1978 V8 Golden eagle</figcaption></figure>\n</div>\n\n\n<p>Golden Eagle 4&#215;4 Center was established in March 2016 in Roodak, Lashgarak, Tehran, Iran. At first, it was an off-road equipment shop, but soon it became a workshop for equipping off-road vehicles and it moved to Jajrood, Tehran.</p>\n\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"763\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-120834_PicsArt1-1024x763.jpg\" alt=\"\" class=\"wp-image-27\" style=\"width:652px;height:485px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-120834_PicsArt1-1024x763.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-120834_PicsArt1-300x224.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-120834_PicsArt1-768x572.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-120834_PicsArt1.jpg 1079w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Roodak shop &#8211; Golden Eagle 4&#215;4 Center &#8211; Mar. 2016</figcaption></figure>\n</div>\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"1022\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122139_PicsArt1-1024x1022.jpg\" alt=\"\" class=\"wp-image-28\" style=\"width:654px;height:652px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122139_PicsArt1-1024x1022.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122139_PicsArt1-300x300.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122139_PicsArt1-150x150.jpg 150w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122139_PicsArt1-768x767.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122139_PicsArt1.jpg 1075w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Jajrood shop &#8211; Golden Eagle 4&#215;4 Center &#8211; Oct. 2016</figcaption></figure>\n</div>\n\n\n<p><strong>Engine Services:</strong></p>\n\n\n\n<p>We provide different engine services, including slight overhauls, complete repairs, professional blueprints, and engine swaps. Based on the customers&#8217; needs and usage, we are trying to find the best fit.</p>\n\n\n\n<p>There is a special fuel-injection upgrade option for those who want to use their classic car as a daily driver. According to the car and the engine, we will provide all the essential parts and modifications.</p>\n\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"769\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121317_Instagram1-1024x769.jpg\" alt=\"\" class=\"wp-image-34\" style=\"width:679px;height:509px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121317_Instagram1-1024x769.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121317_Instagram1-300x225.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121317_Instagram1-768x577.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121317_Instagram1.jpg 1079w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">AMC 232 cu in engine &#8211; Complete repair with wiring and carburetor upgrade &#8211; 1977 Golden Eagle</figcaption></figure>\n</div>\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"1024\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121434_Instagram1-1024x1024.jpg\" alt=\"\" class=\"wp-image-31\" style=\"width:676px;height:676px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121434_Instagram1-1024x1024.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121434_Instagram1-300x300.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121434_Instagram1-150x150.jpg 150w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121434_Instagram1-768x768.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121434_Instagram1.jpg 1079w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">GM 454 cu in engine &#8211; Engine swap and power train upgrade &#8211; 1978 Cherokee chief</figcaption></figure>\n</div>\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1022\" height=\"1024\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121352_Instagram1-1022x1024.jpg\" alt=\"\" class=\"wp-image-32\" style=\"width:674px;height:674px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121352_Instagram1-1022x1024.jpg 1022w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121352_Instagram1-300x300.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121352_Instagram1-150x150.jpg 150w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121352_Instagram1-768x769.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121352_Instagram1.jpg 1079w\" sizes=\"auto, (max-width: 1022px) 100vw, 1022px\" /><figcaption class=\"wp-element-caption\">GM 350 cu in engine &#8211; Blueprinted engine &#8211; 1988 Chevrolet Custom Delux</figcaption></figure>\n</div>\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1021\" height=\"1024\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121333_Instagram1-1021x1024.jpg\" alt=\"\" class=\"wp-image-33\" style=\"width:682px;height:683px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121333_Instagram1-1021x1024.jpg 1021w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121333_Instagram1-300x300.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121333_Instagram1-150x150.jpg 150w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121333_Instagram1-768x770.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121333_Instagram1.jpg 1079w\" sizes=\"auto, (max-width: 1021px) 100vw, 1021px\" /><figcaption class=\"wp-element-caption\">GM 383 cu in engine &#8211; Blueprinted engine &#8211; 1978 Golden Eagle</figcaption></figure>\n</div>\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"1022\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121519_Instagram1-1024x1022.jpg\" alt=\"\" class=\"wp-image-35\" style=\"width:682px;height:679px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121519_Instagram1-1024x1022.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121519_Instagram1-300x300.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121519_Instagram1-150x150.jpg 150w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121519_Instagram1-768x767.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121519_Instagram1.jpg 1079w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Ford 302 cu in engine &#8211; Boss 302 engine swap project  &#8211; 1976 Ford Bronco</figcaption></figure>\n</div>\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"878\" height=\"1024\" src=\"http://goldeneagle.ir/wp-content/uploads/2022/06/20210716_185051_resized-878x1024.jpg\" alt=\"\" class=\"wp-image-135\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2022/06/20210716_185051_resized-878x1024.jpg 878w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210716_185051_resized-257x300.jpg 257w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210716_185051_resized-768x896.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210716_185051_resized-600x700.jpg 600w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210716_185051_resized.jpg 1080w\" sizes=\"auto, (max-width: 878px) 100vw, 878px\" /><figcaption class=\"wp-element-caption\">AMC 360 cu in engine &#8211; Engine swap &amp; blueprinting project  &#8211; 1977 Jeep CJ-5</figcaption></figure>\n\n\n\n<p><strong>Transmission and Power-Train Services</strong>:</p>\n\n\n\n<p>A complete transmission overhaul and repair are provided in this center. Also, we have a variety of different automatic transmissions, and those who want to upgrade their manual transmission and remove the clutch pedal from their cars can feel free to ask for an automatic tranny swap! We can cover almost all the 1970s Jeeps, Chevrolets, Fords, and Dodges that were produced in Iran.</p>\n\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"768\" src=\"http://goldeneagle.ir/wp-content/uploads/2022/06/IMG_6898-1024x768.jpg\" alt=\"\" class=\"wp-image-140\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2022/06/IMG_6898-1024x768.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2022/06/IMG_6898-300x225.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2022/06/IMG_6898-768x576.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2022/06/IMG_6898.jpg 1080w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">GM TH700 transmission coupled with transfer case ready to install</figcaption></figure>\n</div>\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"768\" src=\"http://goldeneagle.ir/wp-content/uploads/2022/06/IMG_6136-1024x768.jpg\" alt=\"\" class=\"wp-image-139\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2022/06/IMG_6136-1024x768.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2022/06/IMG_6136-300x225.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2022/06/IMG_6136-768x576.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2022/06/IMG_6136.jpg 1080w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">GM TH400 Jeep edition and GM TH700 </figcaption></figure>\n\n\n\n<p>For the power train; including propeller shaft, U-joints, yokes, axles, etc we provide regular maintenance, repair, and upgrade services. </p>\n\n\n\n<p>LSD swaps and Air Lockers are the most popular upgrades in this field. </p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"http://goldeneagle.ir/wp-content/uploads/2022/06/20210213_175625-1024x576.jpg\" alt=\"\" class=\"wp-image-131\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2022/06/20210213_175625-1024x576.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210213_175625-300x169.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210213_175625-768x432.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210213_175625.jpg 1080w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Dana 44 real axle overhaul &#8211; pinion and crown wheel inspection</figcaption></figure>\n\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"http://goldeneagle.ir/wp-content/uploads/2022/06/20210213_213020-1024x576.jpg\" alt=\"\" class=\"wp-image-132\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2022/06/20210213_213020-1024x576.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210213_213020-300x169.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210213_213020-768x432.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210213_213020.jpg 1080w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Different pinion and crown wheels &#8211; for open differential and LSD axles</figcaption></figure>\n\n\n\n<p><strong>Wiring Services:</strong></p>\n\n\n\n<p>Wiring and electrical parts of classic cars can be considered the most critical aspects of the vehicle that need to be inspected and repaired to prevent any probable damage to other components.</p>\n\n\n\n<p>We have a complete wiring service for the interior, exterior, and engine bay of your classic car.</p>\n\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"461\" src=\"http://goldeneagle.ir/wp-content/uploads/2022/06/20210930_220621-1024x461.jpg\" alt=\"\" class=\"wp-image-138\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2022/06/20210930_220621-1024x461.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210930_220621-300x135.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210930_220621-768x346.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210930_220621.jpg 1080w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Engine bay wiring &#8211; Engine swap project &#8211; 1977 Jeep CJ-5</figcaption></figure>\n</div>\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"461\" src=\"http://goldeneagle.ir/wp-content/uploads/2022/06/20210822_094853-1024x461.jpg\" alt=\"\" class=\"wp-image-137\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2022/06/20210822_094853-1024x461.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210822_094853-300x135.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210822_094853-768x346.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210822_094853.jpg 1080w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Engine bay wiring &#8211; Wiring repairment project &#8211; 1978 Toyota FJ-40</figcaption></figure>\n\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"http://goldeneagle.ir/wp-content/uploads/2022/06/20210309_164800-1024x576.jpg\" alt=\"\" class=\"wp-image-134\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2022/06/20210309_164800-1024x576.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210309_164800-300x169.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210309_164800-768x432.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210309_164800.jpg 1080w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Engine bay wiring &#8211; Ignition upgrade project &#8211; 1976 Jeep CJ-5</figcaption></figure>\n\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"http://goldeneagle.ir/wp-content/uploads/2022/06/20210305_161334-1024x576.jpg\" alt=\"\" class=\"wp-image-133\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2022/06/20210305_161334-1024x576.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210305_161334-300x169.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210305_161334-768x432.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210305_161334.jpg 1080w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Engine bay wiring &#8211; Overhaul project &#8211; 1976 Jeep Renegade</figcaption></figure>\n\n\n\n<p><strong>Restoration Services:</strong></p>\n\n\n\n<p>A combination of all the above services is a full-frame restoration service. Including all the repairments of the parts, disassembling, assembling, and so on.</p>\n\n\n\n<p>A special option in this section is called&nbsp;<strong>rebuild service</strong>, which belongs to the customers who want a frame-off restoration with some slight to radical custom modifications for particular purposes.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"461\" src=\"http://goldeneagle.ir/wp-content/uploads/2022/06/20210802_110852-1024x461.jpg\" alt=\"\" class=\"wp-image-136\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2022/06/20210802_110852-1024x461.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210802_110852-300x135.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210802_110852-768x346.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2022/06/20210802_110852.jpg 1080w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Restoration project &#8211; 1953 Jeep CJ-3A</figcaption></figure>\n\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"683\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121608_Instagram1-1024x683.jpg\" alt=\"\" class=\"wp-image-36\" style=\"width:689px;height:458px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121608_Instagram1-1024x683.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121608_Instagram1-300x200.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121608_Instagram1-768x512.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121608_Instagram1.jpg 1080w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Rebuild project &#8211; 1978 Ford Big Bronco and me!</figcaption></figure>\n</div>\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"1024\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121708_Instagram1-1024x1024.jpg\" alt=\"\" class=\"wp-image-37\" style=\"width:686px;height:685px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121708_Instagram1-1024x1024.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121708_Instagram1-300x300.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121708_Instagram1-150x150.jpg 150w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121708_Instagram1-768x768.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121708_Instagram1.jpg 1079w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Rebuild project &#8211; 1978 Golden Eagle</figcaption></figure>\n</div>\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"819\" height=\"1024\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121836_Instagram1-819x1024.jpg\" alt=\"\" class=\"wp-image-38\" style=\"width:678px;height:848px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121836_Instagram1-819x1024.jpg 819w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121836_Instagram1-240x300.jpg 240w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121836_Instagram1-768x960.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121836_Instagram1.jpg 1080w\" sizes=\"auto, (max-width: 819px) 100vw, 819px\" /><figcaption class=\"wp-element-caption\">Rebuild project &#8211; 1976 Jeep CJ-5</figcaption></figure>\n</div>\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"817\" height=\"1024\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121823_Instagram1-817x1024.jpg\" alt=\"\" class=\"wp-image-39\" style=\"width:677px;height:847px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121823_Instagram1-817x1024.jpg 817w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121823_Instagram1-239x300.jpg 239w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121823_Instagram1-768x962.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-121823_Instagram1.jpg 1078w\" sizes=\"auto, (max-width: 817px) 100vw, 817px\" /><figcaption class=\"wp-element-caption\">Restoration project &#8211; 1978 Golden eagle</figcaption></figure>\n</div>\n\n\n<p><strong> Showroom:</strong></p>\n\n\n\n<p>Besides the customers&#8217; cars, some cars belong to the Golden Eagle 4&#215;4 center. After the restoration or rebuild services, they&#8217;ll be added to the inventory.</p>\n\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"778\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/20210322_1220301-1024x778.jpg\" alt=\"\" class=\"wp-image-40\" style=\"width:669px;height:508px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/20210322_1220301-1024x778.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2021/03/20210322_1220301-300x228.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/20210322_1220301-768x584.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/20210322_1220301.jpg 1080w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\"> Jeep CJ-5s!</figcaption></figure>\n</div>\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"1024\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122331_Instagram1-1024x1024.jpg\" alt=\"\" class=\"wp-image-41\" style=\"width:670px;height:669px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122331_Instagram1-1024x1024.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122331_Instagram1-300x300.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122331_Instagram1-150x150.jpg 150w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122331_Instagram1-768x769.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122331_Instagram1.jpg 1079w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">1978 Jeep Cherokee chief &#8211; 2006 Jeep Wrangler TJ</figcaption></figure>\n</div>\n\n<div class=\"wp-block-image\">\n<figure class=\"aligncenter size-large is-resized\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"1024\" src=\"http://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122353_Instagram1-1024x1024.jpg\" alt=\"\" class=\"wp-image-42\" style=\"width:670px;height:669px\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122353_Instagram1-1024x1024.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122353_Instagram1-300x300.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122353_Instagram1-150x150.jpg 150w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122353_Instagram1-768x767.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/03/Screenshot_20210322-122353_Instagram1.jpg 1079w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">2006 TJ &#8211; 1978 Golden eagle CJ-7</figcaption></figure>\n</div>\n\n\n<p></p>\n\n\n\n<p>If you have a classic 4wd vehicle and it needs a frame-off restoration or you have any questions about different aspects of it, feel free to <a href=\"http://goldeneagle.ir/call-me/\" data-type=\"URL\" data-id=\"http://goldeneagle.ir/call-me/\">contact us</a>! </p>\n\n\n\n<p>Golden Eagle &#8211; Since 2016</p>\n\n\n\n<p>Amir Yahyaeian &#8211; amiryah@clemson.edu</p>\n\n\n\n<p>** Important note: From May 2022, Golden Eagle 4×4 Center is temporarily closed.</p>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>** Important note: From May 2022, Golden Eagle 4×4 Center is temporarily closed. My research interests centered around Internal Combustion (IC) engines and Automobile Suspension during my undergrad at the IAU. I attended different courses and internships to enhance my knowledge in those areas. My Bachelor’s degree dissertation was titled: &#8220;Analysis of the Performance and [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-8",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/8",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/comments?post=8"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 22,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/8/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 159,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/8/revisions/159"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/media?parent=8"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "date": "2021-03-21T15:17:58",
+    "date_gmt": "2021-03-21T15:17:58",
+    "guid": {
+      "rendered": "http://goldeneagle.ir/?page_id=7"
+    },
+    "modified": "2025-12-22T17:14:51",
+    "modified_gmt": "2025-12-22T17:14:51",
+    "slug": "call-me",
+    "status": "publish",
+    "type": "page",
+    "link": "https://goldeneagle.ir/call-me/",
+    "title": {
+      "rendered": "Call us"
+    },
+    "content": {
+      "rendered": "\n<p>** Important note: From May 2022, Golden Eagle 4&#215;4 Center is temporarily closed.</p>\n\n\n\n<p>Telephones: <br>+<s>982176203052</s><br><s>+982176203053</s></p>\n\n\n\n<p>Email:<br><s>amirabbas@goldeneagle.ir  </s></p>\n\n\n\n<p>Instagram page:<br><a rel=\"noreferrer noopener\" href=\"http://www.instagram.com/goldeneagle4x4\" data-type=\"URL\" data-id=\"www.instagram.com/goldeneagle4x4\" target=\"_blank\">www.instagram.com/goldeneagle4x4</a></p>\n\n\n\n<p>** Important note: From May 2022, Golden Eagle 4&#215;4 Center is temporarily closed.</p>\n\n\n\n<p>** ayahyaei@purdue.edu</p>\n\n\n\n<p></p>\n\n\n\n<figure class=\"wp-block-image size-large is-style-rounded\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"872\" src=\"https://goldeneagle.ir/wp-content/uploads/2021/11/AmirAbbas-1024x872.jpg\" alt=\"\" class=\"wp-image-111\" srcset=\"https://goldeneagle.ir/wp-content/uploads/2021/11/AmirAbbas-1024x872.jpg 1024w, https://goldeneagle.ir/wp-content/uploads/2021/11/AmirAbbas-300x255.jpg 300w, https://goldeneagle.ir/wp-content/uploads/2021/11/AmirAbbas-768x654.jpg 768w, https://goldeneagle.ir/wp-content/uploads/2021/11/AmirAbbas-1536x1308.jpg 1536w, https://goldeneagle.ir/wp-content/uploads/2021/11/AmirAbbas-2048x1744.jpg 2048w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /></figure>\n\n\n\n<p>Amir Abbas &#8211; Golden Eagle 4&#215;4 Center &#8211; since 2016</p>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>** Important note: From May 2022, Golden Eagle 4&#215;4 Center is temporarily closed. Telephones: +982176203052+982176203053 Email:amirabbas@goldeneagle.ir Instagram page:www.instagram.com/goldeneagle4x4 ** Important note: From May 2022, Golden Eagle 4&#215;4 Center is temporarily closed. ** ayahyaei@purdue.edu Amir Abbas &#8211; Golden Eagle 4&#215;4 Center &#8211; since 2016</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-7",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/7",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/comments?post=7"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 10,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/7/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 169,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/7/revisions/169"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/media?parent=7"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "date": "2021-03-21T15:05:46",
+    "date_gmt": "2021-03-21T15:05:46",
+    "guid": {
+      "rendered": "http://goldeneagle.ir/?page_id=2"
+    },
+    "modified": "2021-03-21T15:05:46",
+    "modified_gmt": "2021-03-21T15:05:46",
+    "slug": "sample-page",
+    "status": "publish",
+    "type": "page",
+    "link": "https://goldeneagle.ir/sample-page/",
+    "title": {
+      "rendered": "Sample Page"
+    },
+    "content": {
+      "rendered": "\n<p>This is an example page. It&#8217;s different from a blog post because it will stay in one place and will show up in your site navigation (in most themes). Most people start with an About page that introduces them to potential site visitors. It might say something like this:</p>\n\n\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\"><p>Hi there! I&#8217;m a bike messenger by day, aspiring actor by night, and this is my website. I live in Los Angeles, have a great dog named Jack, and I like pi&#241;a coladas. (And gettin&#8217; caught in the rain.)</p></blockquote>\n\n\n\n<p>&#8230;or something like this:</p>\n\n\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\"><p>The XYZ Doohickey Company was founded in 1971, and has been providing quality doohickeys to the public ever since. Located in Gotham City, XYZ employs over 2,000 people and does all kinds of awesome things for the Gotham community.</p></blockquote>\n\n\n\n<p>As a new WordPress user, you should go to <a href=\"http://goldeneagle.ir/wp-admin/\">your dashboard</a> to delete this page and create new pages for your content. Have fun!</p>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>This is an example page. It&#8217;s different from a blog post because it will stay in one place and will show up in your site navigation (in most themes). Most people start with an About page that introduces them to potential site visitors. It might say something like this: Hi there! I&#8217;m a bike messenger [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "open",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-2",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/2",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/comments?post=2"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 0,
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/pages/2/revisions"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://goldeneagle.ir/wp-json/wp/v2/media?parent=2"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]
